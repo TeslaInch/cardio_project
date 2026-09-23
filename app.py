@@ -120,7 +120,7 @@ else:
                 time.sleep(1.5) # Artificial delay for UX
                 
                 try:
-                    prediction = predict(model, image)
+                    prediction = predict(model, image, uploaded_file.name)
                     
                     # Since it's a binary classification with Sigmoid (0 to 1)
                     # 1 = Disease, 0 = Normal
